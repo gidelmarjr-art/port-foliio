@@ -12,6 +12,7 @@ import minhasFinancias from "../assets/img/minhas-financias.png";
 import docurasdahavsfinancias from "../assets/img/docurasdahavsfinancias.png";
 import aurenirpsicologa from "../assets/img/aurenirpsicologa.png";
 import coffeebook from "../assets/img/CoffeBook.png";
+import logidoc from "../assets/img/logidoc.png";
 
 export const projects = [
   {
@@ -23,6 +24,17 @@ export const projects = [
     description: {
       pt: "Este site: estrutura em React com componentes reutilizáveis, sistema de temas e i18n, e animações inspiradas em blueprints técnicos.",
       en: "This very site: a React structure with reusable components, a theme + i18n system, and animations inspired by technical blueprints.",
+    },
+  },
+  {
+    id: "LogiDoc",
+    name: "LogiDoc",
+    image: logidoc,
+    repo: "https://github.com/gidelmarjr-art/",
+    tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
+    description: {
+      pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
+      en: "High-performance 100% Web SaaS platform for issuing, validating, managing, and storing Electronic Transport Knowledge and Electronic Manifests of Fiscal Documents.",
     },
   },
   {
