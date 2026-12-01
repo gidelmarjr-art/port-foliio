@@ -13,6 +13,7 @@ import docurasdahavsfinancias from "../assets/img/docurasdahavsfinancias.png";
 import aurenirpsicologa from "../assets/img/aurenirpsicologa.png";
 import coffeebook from "../assets/img/CoffeBook.png";
 import logidoc from "../assets/img/logidoc.png";
+import infotech from "../assets/img/infotech.png";
 
 export const projects = [
   {
