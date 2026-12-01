@@ -38,6 +38,17 @@ export const projects = [
     },
   },
   {
+    id: "InfoTech",
+    name: "InfoTech",
+    image: infotech,
+    repo: "https://github.com/gidelmarjr-art/InfoTech",
+    tags: ["C#", "PowerShell"],
+    description: {
+      pt: "Widget flutuante para computadores que mostra uso e temperatura de CPU, GPU e RAM em tempo real, inspirado no widget Desempenho do Xbox Game Bar.",
+      en: "Floating widget for computers that displays real-time CPU, GPU, and RAM usage and temperature, inspired by the Xbox Game Bar's Performance widget.",
+    },
+  },
+  {
     id: "financeday",
     name: "FinanceDay",
     image: financeday,
