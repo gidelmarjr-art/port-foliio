@@ -31,7 +31,7 @@ export const projects = [
     id: "LogiDoc",
     name: "LogiDoc",
     image: logidoc,
-    repo: "https://github.com/gidelmarjr-art/",
+    repo: "https://rodofisc.rodofisc.workers.dev/",
     tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
     description: {
       pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
