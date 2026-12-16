@@ -32,7 +32,7 @@ export const translations = {
       eyebrow: "Sobre mim",
       titleA: "Sobre",
       titleB: "Mim",
-      lead: "Desenvolvedor full stack focado em construir sistemas eficientes, explorando a fundo a segurança da informação — do backend à interface, com boas práticas do início ao fim.",
+      lead: "Olá, eu sou o Gidelmar Júnior, um desenvolvedor full stack focado em construir sistemas eficientes, explorando a fundo a segurança da informação, do backend à interface, com boas práticas do início ao fim.",
       description:
         "Gosto de projetos onde arquitetura e experiência do usuário andam juntas: uma API bem desenhada só entrega valor quando chega numa interface clara. É esse equilíbrio que busco em cada linha de código.",
       stat1Title: "Sites & Sistemas",
