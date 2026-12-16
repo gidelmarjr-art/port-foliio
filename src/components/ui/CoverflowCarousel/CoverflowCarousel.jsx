@@ -8,7 +8,7 @@ const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : use
  * Carrossel "coverflow" 3D (porta do componente shadcn coverflow-carousel
  * para JSX + CSS puro, sem Tailwind/TypeScript), com cartões retangulares.
  *
- * slides: [{ src, alt, title, href, ctaLabel?, description, tags }]
+ * slides: [{ src, alt, title, site?, repo?, description, tags }]
  */
 export default function CoverflowCarousel({
   slides,
@@ -21,7 +21,8 @@ export default function CoverflowCarousel({
   aspect = 16 / 10,
   gap = 0.05, // espaço entre cards (fração da largura)
   loop = true,
-  ctaLabel = "Ver repositório",
+  siteLabel = "Ver projeto",
+  repoLabel = "Ver repositório",
   prevLabel = "Projeto anterior",
   nextLabel = "Próximo projeto",
   label = "Projetos em destaque",
@@ -172,12 +173,13 @@ export default function CoverflowCarousel({
     if (!drag || drag.id !== event.pointerId) return;
     dragRef.current = null;
 
-    // Toque/clique simples (sem arrastar): card central abre o repositório,
+    // Toque/clique simples (sem arrastar): card central abre o projeto (ou o repositório),
     // card lateral vem para o centro.
     if (!drag.moved && drag.index !== null && event.type === "pointerup") {
       const centered = indexAt(posRef.current) === drag.index;
-      if (centered && slides[drag.index]?.href) {
-        window.open(slides[drag.index].href, "_blank", "noopener,noreferrer");
+      const url = slides[drag.index]?.site || slides[drag.index]?.repo;
+      if (centered && url) {
+        window.open(url, "_blank", "noopener,noreferrer");
         settle(Math.round(posRef.current));
       } else {
         goTo(drag.index);
@@ -249,7 +251,7 @@ export default function CoverflowCarousel({
         >
           {slides.map((slide, index) => (
             <div
-              key={slide.href || slide.title || index}
+              key={slide.title || index}
               ref={(node) => {
                 cardRefs.current[index] = node;
               }}
@@ -297,16 +299,31 @@ export default function CoverflowCarousel({
             </div>
           )}
           {active.description && <p className="cf__desc">{active.description}</p>}
-          {active.href && (
-            <a
-              className="btn btn-secondary cf__cta"
-              href={active.href}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {active.ctaLabel ?? ctaLabel}
-              <ArrowUpRight size={15} />
-            </a>
+          {(active.site || active.repo) && (
+            <div className="cf__actions">
+              {active.site && (
+                <a
+                  className="btn btn-primary cf__cta"
+                  href={active.site}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {siteLabel}
+                  <ArrowUpRight size={15} />
+                </a>
+              )}
+              {active.repo && (
+                <a
+                  className="btn btn-secondary cf__cta"
+                  href={active.repo}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {repoLabel}
+                  <ArrowUpRight size={15} />
+                </a>
+              )}
+            </div>
           )}
         </div>
       )}

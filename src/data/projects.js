@@ -15,6 +15,7 @@ import coffeebook from "../assets/img/CoffeBook.png";
 import logidoc from "../assets/img/logidoc.png";
 import infotech from "../assets/img/infotech.png";
 
+// repo e site são opcionais: cada botão só aparece se o link existir.
 export const projects = [
   {
     id: "portifolio",
@@ -31,8 +32,7 @@ export const projects = [
     id: "LogiDoc",
     name: "LogiDoc",
     image: logidoc,
-    repo: "https://rodofisc.rodofisc.workers.dev/",
-    linkType: "site",
+    site: "https://rodofisc.rodofisc.workers.dev/",
     tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
     description: {
       pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
@@ -44,6 +44,7 @@ export const projects = [
     name: "InfoTech",
     image: infotech,
     repo: "https://github.com/gidelmarjr-art/InfoTech",
+    site: "https://infotech-omega-dusky.vercel.app",
     tags: ["C#", "PowerShell"],
     description: {
       pt: "Widget flutuante para computadores que mostra uso e temperatura de CPU, GPU e RAM em tempo real, inspirado no widget Desempenho do Xbox Game Bar.",
@@ -55,6 +56,7 @@ export const projects = [
     name: "FinanceDay",
     image: financeday,
     repo: "https://github.com/gidelmarjr-art/financeday",
+    site: "https://financeday.vercel.app",
     tags: ["React", "Vite", "CSS", "Frankfurter API", "Vercel"],
     description: {
       pt: "Painel de câmbio global em tempo real com leitura analítica por IA — projeto construído com uma landing page de marketing e um dashboard funcional.",
@@ -67,6 +69,7 @@ export const projects = [
     name: "Yummy - Restaurante",
     image: yummy,
     repo: "https://github.com/gidelmarjr-art/yummy",
+    site: "https://yummy-one-phi.vercel.app",
     tags: ["React", "Python", "CSS", "JavaScript", "Vercel", "MySQL", "Render"],
     description: {
       pt: "Aplicação web para restaurante, com landing page profissional e serviços como pedidos online.",
@@ -91,6 +94,7 @@ export const projects = [
     name: "Polypla",
     image: polypla,
     repo: "https://github.com/gidelmarjr-art/polyypla-as",
+    site: "https://polypla.vercel.app",
     tags: ["React", "JavaScript", "CSS", "Vercel"],
     description: {
       pt: "Aplicação web de gerenciamento de tarefas e projetos com suporte a quadros interativos, organização de fluxo de trabalho e controle de status em tempo real.",
@@ -103,6 +107,7 @@ export const projects = [
     name: "Minhas Finanças",
     image: minhasFinancias,
     repo: "https://github.com/gidelmarjr-art/minhas-financias",
+    site: "https://minhas-financias-navy.vercel.app",
     tags: [
       "React",
       "Vite",
@@ -123,6 +128,7 @@ export const projects = [
     name: "Doçuras da Hav's",
     image: docurasdahavs,
     repo: "https://github.com/gidelmarjr-art/docuras-da-havs",
+    site: "https://docuras-da-havs.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
     description: {
       pt: "Ateliê artesanal de bolos e doces personalizados, onde cada encomenda é desenhada, esculpida e decorada à mão para transformar datas especiais em memórias afetivas.",
@@ -135,6 +141,7 @@ export const projects = [
     name: "Ana Giedry - Nutricionista",
     image: nutricionista,
     repo: "https://github.com/gidelmarjr-art/anagiedry-port",
+    site: "https://anagiedry-port.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
     description: {
       pt: "Página web para atendimento nutricional individualizado, guiado por ciência e pela sua rotina real através de uma nutricionista formada em ensino superior.",
@@ -147,6 +154,7 @@ export const projects = [
     name: "Dra. Raquel - Médica da Família e Paliativista",
     image: draraquel,
     repo: "https://github.com/gidelmarjr-art/draraquel",
+    site: "https://draraquel-three.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
     description: {
       pt: "Landing page profissional desenvolvida para serviços de medicina de família e cuidados paliativos domiciliares, unindo competência técnica e escuta humana.",
@@ -159,6 +167,7 @@ export const projects = [
     name: "Conecta+",
     image: conecta,
     repo: "https://github.com/gidelmarjr-art/CONECTA-",
+    site: "https://conecta-lilac.vercel.app",
     tags: ["HTML", "CSS", "JavaScript", "Java", "MySQL", "Vercel"],
     description: {
       pt: "Plataforma digital centralizada desenvolvida para conectar voluntários, doadores e ONGs de forma ágil e segura.",
@@ -171,6 +180,7 @@ export const projects = [
     name: "GBraz Contabilidade - Escritório Contábil",
     image: gbrazcontabilidade,
     repo: "https://github.com/gidelmarjr-art/gbraz-contabilidade",
+    site: "https://gbraz-contabilidade-sigma.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
     description: {
       pt: "Landing page profissional desenvolvida para serviços contábeis para diversas áreas, unindo competência técnica e escuta humana.",
@@ -183,6 +193,7 @@ export const projects = [
     name: "Doçuras da Hav's - Finanças",
     image: docurasdahavsfinancias,
     repo: "https://github.com/gidelmarjr-art/docuras-da-havs-financias",
+    site: "https://docuras-da-havs-financias.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
     description: {
       pt: "Painel de controle financeiro empresarial para visualização de gastos e receitas, desenvolvido com tecnologias modernas.",
@@ -194,6 +205,7 @@ export const projects = [
     name: "Aurenir Terto - Psicóloga",
     image: aurenirpsicologa,
     repo: "https://github.com/gidelmarjr-art/aurenir-psicologa",
+    site: "https://aurenir-psicologa.vercel.app",
     tags: [
       "React",
       "Vite",
@@ -212,7 +224,8 @@ export const projects = [
     id: "coffeebook",
     name: "CoffeeBook",
     image: coffeebook,
-    repo: "https://github.com/gidelmarjr-art/coffeebook",
+    repo: "https://github.com/gidelmarjr-art/CoffeBook",
+    site: "https://coffebook.vercel.app",
     tags: ["React", "JavaScript", "CSS", "Vercel"],
     description: {
       pt: "Uma aplicação web moderna desenvolvida para amantes de café e leitura, permitindo explorar harmonizações entre cafés especiais e livros.",

@@ -13,8 +13,8 @@ export default function Projects() {
     src: project.image,
     alt: `Prévia do projeto ${project.name}`,
     title: project.name,
-    href: project.repo,
-    ctaLabel: project.linkType === "site" ? t("projects.siteLabel") : undefined,
+    site: project.site,
+    repo: project.repo,
     description: project.description[lang],
     tags: project.tags,
   }));
@@ -30,7 +30,8 @@ export default function Projects() {
         <div className="projects__carousel">
           <CoverflowCarousel
             slides={slides}
-            ctaLabel={t("projects.repoLabel")}
+            siteLabel={t("projects.siteLabel")}
+            repoLabel={t("projects.repoLabel")}
             prevLabel={t("projects.prev")}
             nextLabel={t("projects.next")}
             label={t("projects.carouselLabel")}

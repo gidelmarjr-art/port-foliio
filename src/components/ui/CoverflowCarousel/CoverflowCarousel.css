@@ -180,6 +180,13 @@
   line-height: 1.65;
 }
 
+.cf__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 .cf__cta {
   padding: 12px 24px;
   font-size: 13px;
