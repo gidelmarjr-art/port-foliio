@@ -32,6 +32,7 @@ export const projects = [
     name: "LogiDoc",
     image: logidoc,
     repo: "https://rodofisc.rodofisc.workers.dev/",
+    linkType: "site",
     tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
     description: {
       pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
@@ -68,8 +69,8 @@ export const projects = [
     repo: "https://github.com/gidelmarjr-art/yummy",
     tags: ["React", "Python", "CSS", "JavaScript", "Vercel", "MySQL", "Render"],
     description: {
-      pt: "Aplicação Web para restaurante, com landing page profissional desenvolvida para serviços como pedidos online, unindo competência técnica e escuta humana.",
-      en: "Web application for restaurants, with a professional landing page developed for services such as online ordering, combining technical competence and human listening.",
+      pt: "Aplicação web para restaurante, com landing page profissional e serviços como pedidos online.",
+      en: "Web application for restaurants, with a professional landing page and services such as online ordering.",
     },
   },
 
@@ -143,7 +144,7 @@ export const projects = [
 
   {
     id: "draraquel",
-    name: "Dra. Raquel - Médica da Fampilia e Paliativista",
+    name: "Dra. Raquel - Médica da Família e Paliativista",
     image: draraquel,
     repo: "https://github.com/gidelmarjr-art/draraquel",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
@@ -179,7 +180,7 @@ export const projects = [
 
   {
     id: "docurasdahavs-financias",
-    name: "Docuras da Hav's - Finanças",
+    name: "Doçuras da Hav's - Finanças",
     image: docurasdahavsfinancias,
     repo: "https://github.com/gidelmarjr-art/docuras-da-havs-financias",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],

@@ -8,7 +8,7 @@ const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : use
  * Carrossel "coverflow" 3D (porta do componente shadcn coverflow-carousel
  * para JSX + CSS puro, sem Tailwind/TypeScript), com cartões retangulares.
  *
- * slides: [{ src, alt, title, href, description, tags }]
+ * slides: [{ src, alt, title, href, ctaLabel?, description, tags }]
  */
 export default function CoverflowCarousel({
   slides,
@@ -304,7 +304,7 @@ export default function CoverflowCarousel({
               target="_blank"
               rel="noreferrer"
             >
-              {ctaLabel}
+              {active.ctaLabel ?? ctaLabel}
               <ArrowUpRight size={15} />
             </a>
           )}

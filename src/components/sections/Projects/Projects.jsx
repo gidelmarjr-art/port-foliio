@@ -14,6 +14,7 @@ export default function Projects() {
     alt: `Prévia do projeto ${project.name}`,
     title: project.name,
     href: project.repo,
+    ctaLabel: project.linkType === "site" ? t("projects.siteLabel") : undefined,
     description: project.description[lang],
     tags: project.tags,
   }));

@@ -6,7 +6,7 @@ import MenuOverlay from "../MenuOverlay/MenuOverlay";
 import "./Navbar.css";
 
 export default function Navbar() {
-  const { lang, toggleLang } = useLang();
+  const { lang, toggleLang, t } = useLang();
   const { theme, toggleTheme } = useTheme();
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -28,10 +28,10 @@ export default function Navbar() {
 
           {/* Links de navegação para telas maiores (Desktop) */}
           <nav className="navbar__nav">
-            <a href="#sobre" className="navbar__link">Sobre</a>
-            <a href="#projetos" className="navbar__link">Projetos</a>
-            <a href="#skills" className="navbar__link">Skills</a>
-            <a href="#contato" className="navbar__link">Contato</a>
+            <a href="#sobre" className="navbar__link">{t("nav.about")}</a>
+            <a href="#projetos" className="navbar__link">{t("nav.projects")}</a>
+            <a href="#habilidades" className="navbar__link">{t("nav.skills")}</a>
+            <a href="#contato" className="navbar__link">{t("nav.contact")}</a>
           </nav>
 
           <div className="navbar__actions">
@@ -68,12 +68,12 @@ export default function Navbar() {
               className={`menu-btn ${menuOpen ? "is-open" : ""}`}
               onClick={() => setMenuOpen((v) => !v)}
               aria-expanded={menuOpen}
-              aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+              aria-label={t(menuOpen ? "nav.closeMenu" : "nav.openMenu")}
             >
               <span className="menu-btn__icon">
                 {menuOpen ? <X size={16} /> : <Menu size={16} />}
               </span>
-              <span className="menu-btn__label">{menuOpen ? "Fechar" : "Menu"}</span>
+              <span className="menu-btn__label">{t(menuOpen ? "nav.close" : "nav.menu")}</span>
             </button>
           </div>
         </div>
