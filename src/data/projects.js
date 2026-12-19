@@ -12,8 +12,9 @@ import minhasFinancias from "../assets/img/minhas-financias.png";
 import docurasdahavsfinancias from "../assets/img/docurasdahavsfinancias.png";
 import aurenirpsicologa from "../assets/img/aurenirpsicologa.png";
 import coffeebook from "../assets/img/CoffeBook.png";
-import logidoc from "../assets/img/logidoc.png";
+import rodofisc from "../assets/img/rodofisc.png";
 import infotech from "../assets/img/infotech.png";
+import floopstore from "../assets/img/floopstore.png";
 
 // repo e site são opcionais: cada botão só aparece se o link existir.
 export const projects = [
@@ -29,10 +30,23 @@ export const projects = [
     },
   },
   {
-    id: "LogiDoc",
-    name: "LogiDoc",
-    image: logidoc,
+    id: "FloopStore",
+    name: "FloopStore",
+    image: floopstore,
+    site: "https://floop-store-gray.vercel.app/",
+    repo: "https://github.com/gidelmarjr-art/FloopStore",
+    tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
+    description: {
+      pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
+      en: "High-performance 100% Web SaaS platform for issuing, validating, managing, and storing Electronic Transport Knowledge and Electronic Manifests of Fiscal Documents.",
+    },
+  },
+  {
+    id: "RodoFisc",
+    name: "RodoFisc",
+    image: rodofisc,
     site: "https://rodofisc.rodofisc.workers.dev/",
+    repo: "https://github.com/gidelmarjr-art",
     tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
     description: {
       pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
