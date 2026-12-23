@@ -118,9 +118,9 @@ export const projects = [
     },
   },
   {
-    id: "Treadly",
-    name: "Treadly",
-    image: treadly,
+    id: "Threadly",
+    name: "Threadly",
+    image: threadly,
     repo: "https://github.com/gidelmarjr-art/Threadly",
     site: "https://threadly-kappa.vercel.app/",
     tags: ["TypeScript", "JavaScript", "CSS", "Python"],
