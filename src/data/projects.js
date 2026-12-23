@@ -17,7 +17,7 @@ import infotech from "../assets/img/infotech.png";
 import floopstore from "../assets/img/floopstore.png";
 import andersonfotografo from "../assets/img/andersonfotografo.png";
 import leituracrist from "../assets/img/leituracrist.png";
-import treadly from "../assets/img/treadly.png";
+import threadly from "../assets/img/threadly.png";
 import bravabotanic from "../assets/img/bravabotanic.png";
 
 // repo e site são opcionais: cada botão só aparece se o link existir.
