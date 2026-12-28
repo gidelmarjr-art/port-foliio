@@ -17,6 +17,8 @@ import andersonfotografo from "../assets/img/andersonfotografo.webp";
 import leituracrist from "../assets/img/leituracrist.webp";
 import threadly from "../assets/img/threadly.webp";
 import bravabotanic from "../assets/img/bravabotanic.webp";
+import conecta from "../assets/img/conecta.webp";
+import financeday from "../assets/img/financeday.webp";
 import cortecerto from "../assets/img/cortecerto.webp";
 import fireburguer from "../assets/img/fireburguer.webp";
 import forneria from "../assets/img/forneria.webp";
@@ -169,6 +171,20 @@ export const projects = [
     },
   },
   {
+    id: "coffeebook",
+    name: "CoffeeBook",
+    image: coffeebook,
+    category: "site",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/CoffeBook",
+    site: "https://coffebook.vercel.app",
+    tags: ["React", "React Router", "Three.js", "Vite", "CSS"],
+    description: {
+      pt: "Uma aplicação web moderna desenvolvida para amantes de café e leitura, permitindo explorar harmonizações entre cafés especiais e livros.",
+      en: "A modern web application developed for coffee and reading enthusiasts, allowing them to explore harmonies between speciality coffees and books.",
+    },
+  },
+  {
     id: "Forneria",
     name: "Forneria",
     image: forneria,
@@ -211,6 +227,20 @@ export const projects = [
     },
   },
 
+  {
+    id: "financeday",
+    name: "FinanceDay",
+    image: financeday,
+    category: "sistema",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/financeday",
+    site: "https://financeday.vercel.app",
+    tags: ["React", "Vite", "React Router", "Recharts", "CSS"],
+    description: {
+      pt: "Painel de câmbio e criptomoedas em tempo real, com conversor, histórico em gráfico e tudo em reais.",
+      en: "A real-time dashboard for exchange rates and crypto, with a converter, history charts and everything in Brazilian reais.",
+    },
+  },
   {
     id: "yummy",
     name: "Yummy - Restaurante",
@@ -320,6 +350,20 @@ export const projects = [
     },
   },
   {
+    id: "conecta",
+    name: "Conecta+",
+    image: conecta,
+    category: "sistema",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/CONECTA-",
+    site: "https://conecta-lilac.vercel.app",
+    tags: ["React", "React Router", "Recharts", "Java", "Micronaut", "MySQL", "Redis"],
+    description: {
+      pt: "Plataforma que aproxima voluntários, doadores e ONGs, com vagas, painel para cada perfil e histórico de impacto.",
+      en: "A platform that brings volunteers, donors and NGOs together, with openings, a dashboard for each profile and an impact history.",
+    },
+  },
+  {
     id: "gbrazcontabilidade",
     name: "GBraz Contabilidade - Escritório Contábil",
     image: gbrazcontabilidade,
@@ -368,20 +412,6 @@ export const projects = [
     description: {
       pt: "Landing page profissional desenvolvida para serviços de psicologia, unindo competência técnica e escuta humana.",
       en: "Professional landing page developed for psychology services, combining technical competence and human listening.",
-    },
-  },
-  {
-    id: "coffeebook",
-    name: "CoffeeBook",
-    image: coffeebook,
-    category: "site",
-    year: 2026,
-    repo: "https://github.com/gidelmarjr-art/CoffeBook",
-    site: "https://coffebook.vercel.app",
-    tags: ["React", "React Router", "Three.js", "Vite", "CSS"],
-    description: {
-      pt: "Uma aplicação web moderna desenvolvida para amantes de café e leitura, permitindo explorar harmonizações entre cafés especiais e livros.",
-      en: "A modern web application developed for coffee and reading enthusiasts, allowing them to explore harmonies between speciality coffees and books.",
     },
   },
 ];

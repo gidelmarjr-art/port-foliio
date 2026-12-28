@@ -605,6 +605,56 @@ export const projectDetails = {
     ],
   },
 
+  financeday: {
+    pt: {
+      purpose:
+        "Para acompanhar câmbio e criptomoedas, é comum abrir um site para cada cotação. O FinanceDay junta tudo em um painel, sempre com valores em reais e sem pedir cadastro. É um projeto de estudo e não recomenda investimentos.",
+      how: [
+        "A visão geral mostra o dólar, as principais moedas e o Bitcoin, com a variação do dia.",
+        "O conversor aceita qualquer par, inclusive entre moeda e criptomoeda.",
+        "As listas trazem 23 moedas e as 20 maiores criptomoedas, com opções de ordem.",
+        "Os gráficos vão de 7 dias a 1 ano.",
+        "Um resumo automático aponta o que mais subiu ou caiu.",
+        "As cotações são consultadas de novo a cada 60 segundos.",
+      ],
+      built:
+        "Feito com React e Vite, com CSS próprio por componente e gráficos em Recharts. As cotações vêm de fontes abertas: Frankfurter, com os dados do Banco Central Europeu, CoinGecko e ExchangeRate-API.",
+      decisions: [
+        ["Tudo na mesma base", "Cada ativo é guardado pelo valor em reais. É isso que permite comparar e converter qualquer par."],
+        ["Aviso quando falta dado", "Sem resposta da fonte, o gráfico mostra uma série ilustrativa e avisa a pessoa na tela."],
+        ["Resumo por regras", "O texto do mercado é montado com cálculos sobre as cotações do momento, então só diz o que os números mostram."],
+        ["Fontes separadas das telas", "Câmbio, criptomoedas e histórico têm serviços próprios. Trocar uma fonte não mexe na interface."],
+      ],
+    },
+    en: {
+      purpose:
+        "Following exchange rates and crypto often means opening a site for each quote. FinanceDay brings everything into one dashboard, always priced in Brazilian reais and with no sign-up. It is a study project and does not recommend investments.",
+      how: [
+        "The overview shows the dollar, the main currencies and Bitcoin, with the day's change.",
+        "The converter takes any pair, including between a currency and a cryptocurrency.",
+        "The lists bring 23 currencies and the 20 largest cryptocurrencies, with sorting options.",
+        "Charts go from 7 days to 1 year.",
+        "An automatic summary points out what rose or fell the most.",
+        "Quotes are checked again every 60 seconds.",
+      ],
+      built:
+        "Built with React and Vite, with custom CSS per component and charts in Recharts. Quotes come from open sources: Frankfurter, with European Central Bank data, CoinGecko and ExchangeRate-API.",
+      decisions: [
+        ["One common base", "Each asset is stored by its value in reais. That is what allows comparing and converting any pair."],
+        ["A notice when data is missing", "If the source does not answer, the chart shows an illustrative series and tells the person on screen."],
+        ["A rule-based summary", "The market text is put together from calculations on the current quotes, so it only says what the numbers show."],
+        ["Sources apart from the screens", "Exchange rates, crypto and history have their own services. Changing a source does not touch the interface."],
+      ],
+    },
+    captions: [
+      ["Página inicial", "Home page"],
+      ["Visão geral do painel", "Dashboard overview"],
+      ["Conversor de moedas", "Currency converter"],
+      ["Lista de moedas", "Currency list"],
+      ["Top 20 criptomoedas", "Top 20 cryptocurrencies"],
+    ],
+  },
+
   yummy: {
     pt: {
       purpose:
@@ -914,6 +964,56 @@ export const projectDetails = {
       ["Abertura", "Opening"],
       ["O que o acompanhamento inclui", "What the care includes"],
       ["Da mensagem à visita", "From the message to the visit"],
+    ],
+  },
+
+  conecta: {
+    pt: {
+      purpose:
+        "Muita gente quer ajudar e não sabe por onde começar, enquanto ONGs precisam de voluntários e doações. O Conecta+ aproxima os dois lados em uma só plataforma. É um projeto feito em equipe e está em desenvolvimento: as telas funcionam com dados de exemplo.",
+      how: [
+        "O voluntário explora as vagas e filtra por área e localidade.",
+        "Cada vaga mostra a causa, a descrição e o lugar, com o botão para se candidatar.",
+        "A ONG tem um painel com vagas, candidatos, doações e relatórios.",
+        "O voluntário acompanha inscrições, horas, medalhas e certificados.",
+        "A administração cuida de ONGs, voluntários e denúncias em uma área própria.",
+        "Um botão na tela troca entre as visões de visitante, voluntário, ONG e administrador, para conhecer cada uma sem criar conta.",
+      ],
+      built:
+        "As telas são feitas em React, com React Router, gráficos em Recharts e animações em Framer Motion. O servidor está sendo construído em Java com Micronaut, MySQL para os dados e Redis para as sessões, e ainda não está ligado às telas.",
+      decisions: [
+        ["Uma área para cada perfil", "Visitante, voluntário, ONG e administrador veem menus e páginas diferentes, e as rotas conferem o perfil."],
+        ["Telas antes do servidor", "Com dados de exemplo, dá para navegar e validar a ideia enquanto a API é feita."],
+        ["Sessão com prazo", "No servidor, a senha é guardada em hash e a sessão fica no Redis, com validade de 12 horas."],
+        ["Tema claro e escuro", "A escolha fica salva no navegador e, na primeira visita, segue a preferência do aparelho."],
+      ],
+    },
+    en: {
+      purpose:
+        "Many people want to help and do not know where to start, while NGOs need volunteers and donations. Conecta+ brings both sides together on one platform. It is a team project and still in development: the screens run on sample data.",
+      how: [
+        "Volunteers explore openings and filter them by area and location.",
+        "Each opening shows the cause, the description and the place, with a button to apply.",
+        "NGOs have a dashboard with openings, applicants, donations and reports.",
+        "Volunteers follow their applications, hours, badges and certificates.",
+        "Administrators handle NGOs, volunteers and reports of abuse in their own area.",
+        "A button on the screen switches between the visitor, volunteer, NGO and administrator views, so you can see each one without an account.",
+      ],
+      built:
+        "The screens are built in React, with React Router, Recharts for charts and Framer Motion for animations. The server is being built in Java with Micronaut, MySQL for data and Redis for sessions, and is not connected to the screens yet.",
+      decisions: [
+        ["An area for each profile", "Visitors, volunteers, NGOs and administrators see different menus and pages, and the routes check the profile."],
+        ["Screens before the server", "With sample data, the idea can be explored and validated while the API is being built."],
+        ["Sessions that expire", "On the server, passwords are stored as hashes and sessions live in Redis, valid for 12 hours."],
+        ["Light and dark theme", "The choice is saved in the browser and, on the first visit, follows the device preference."],
+      ],
+    },
+    captions: [
+      ["Página inicial", "Home page"],
+      ["Vagas de voluntariado, com filtros", "Volunteer openings, with filters"],
+      ["Painel da ONG, com dados de exemplo", "NGO dashboard, with sample data"],
+      ["Gestão de vagas", "Managing openings"],
+      ["Trajetória do voluntário", "The volunteer's journey"],
     ],
   },
 
