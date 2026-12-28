@@ -1,41 +1,45 @@
+import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { useScrollReveal } from "../../../hooks/useScrollReveal";
-import CoverflowCarousel from "../../ui/CoverflowCarousel/CoverflowCarousel";
+import ProjectCard from "../../ui/ProjectCard/ProjectCard";
 import { projects } from "../../../data/projects";
-
 import "./Projects.css";
 
-export default function Projects() {
-  const { lang, t } = useLang();
-  const ref = useScrollReveal();
+// A prévia segue a ordem de projects.js, sem o próprio portfólio.
+const preview = projects.filter((project) => project.id !== "portifolio").slice(0, 6);
 
-  const slides = projects.map((project) => ({
-    src: project.image,
-    alt: `Prévia do projeto ${project.name}`,
-    title: project.name,
-    site: project.site,
-    repo: project.repo,
-    description: project.description[lang],
-    tags: project.tags,
-  }));
+function PreviewItem({ project }) {
+  const ref = useScrollReveal();
+  return (
+    <li ref={ref} className="reveal">
+      <ProjectCard project={project} />
+    </li>
+  );
+}
+
+export default function Projects() {
+  const { t } = useLang();
 
   return (
-    <section ref={ref} className="sheet projects reveal" id="projetos">
+    <section className="sheet projects" id="projetos">
       <div className="container">
         <span className="sheet__eyebrow">{t("projects.eyebrow")}</span>
-        <h2 className="sheet__title projects__title">
+        <h2 className="sheet__title">
           {t("projects.titleA")} <span>{t("projects.titleB")}</span>
         </h2>
 
-        <div className="projects__carousel">
-          <CoverflowCarousel
-            slides={slides}
-            siteLabel={t("projects.siteLabel")}
-            repoLabel={t("projects.repoLabel")}
-            prevLabel={t("projects.prev")}
-            nextLabel={t("projects.next")}
-            label={t("projects.carouselLabel")}
-          />
+        <ul className="project-grid">
+          {preview.map((project) => (
+            <PreviewItem key={project.id} project={project} />
+          ))}
+        </ul>
+
+        <div className="projects__all">
+          <Link to="/projetos" className="btn btn-primary">
+            {t("projects.seeAll")} ({projects.length})
+            <ArrowRight size={16} />
+          </Link>
         </div>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { sections, social } from "../../../data/site";
 import "./MenuOverlay.css";
@@ -19,16 +20,16 @@ export default function MenuOverlay({ open, onClose }) {
 
       <nav className="menu-overlay__nav">
         {sections.map((section, index) => (
-          <a
+          <Link
             key={section.id}
-            href={`#${section.id}`}
+            to={section.id === "projetos" ? "/projetos" : `/#${section.id}`}
             onClick={onClose}
             className="menu-overlay__link"
             style={{ "--i": index }}
           >
             <span className="menu-overlay__link-index">0{index + 1}</span>
             {t(section.navKey)}
-          </a>
+          </Link>
         ))}
       </nav>
 

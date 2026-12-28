@@ -235,3 +235,8 @@ ul {
     padding-block: 68px;
   }
 }
+
+/* Espaço reservado enquanto uma página carrega */
+.page-loading {
+  min-height: 100vh;
+}

@@ -1,0 +1,13 @@
+.not-found {
+  min-height: 80vh;
+  padding-top: 180px;
+}
+
+.not-found .sheet__title {
+  margin-bottom: 20px;
+}
+
+.not-found p {
+  margin-bottom: 32px;
+  color: var(--paper-dim);
+}

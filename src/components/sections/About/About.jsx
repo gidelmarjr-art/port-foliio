@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { useScrollReveal } from "../../../hooks/useScrollReveal";
 import { social } from "../../../data/site";
@@ -26,9 +27,9 @@ export default function About() {
           <p className="about__description">{t("about.description")}</p>
 
           <div className="about__actions">
-            <a href="#contato" className="btn btn-primary">
+            <Link to="/#contato" className="btn btn-primary">
               {t("about.ctaPrimary")}
-            </a>
+            </Link>
             <a href={social.github.url} target="_blank" rel="noreferrer" className="btn btn-secondary">
               {t("about.ctaSecondary")} <ArrowUpRight size={15} />
             </a>

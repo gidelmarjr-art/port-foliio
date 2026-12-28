@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Sun, Moon, Menu, X } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { useTheme } from "../../../context/ThemeContext";
 import MenuOverlay from "../MenuOverlay/MenuOverlay";
@@ -22,16 +23,16 @@ export default function Navbar() {
     <>
       <header className={`navbar-wrap ${scrolled ? "is-scrolled" : ""} theme-${theme}`}>
         <div className="navbar container">
-          <a href="#inicio" className="navbar__logo" aria-label="Gidelmar Júnior">
+          <Link to="/#inicio" className="navbar__logo" aria-label="Gidelmar Júnior">
             G<span>.</span>JR
-          </a>
+          </Link>
 
           {/* Links de navegação para telas maiores (Desktop) */}
           <nav className="navbar__nav">
-            <a href="#sobre" className="navbar__link">{t("nav.about")}</a>
-            <a href="#projetos" className="navbar__link">{t("nav.projects")}</a>
-            <a href="#habilidades" className="navbar__link">{t("nav.skills")}</a>
-            <a href="#contato" className="navbar__link">{t("nav.contact")}</a>
+            <Link to="/#sobre" className="navbar__link">{t("nav.about")}</Link>
+            <Link to="/projetos" className="navbar__link">{t("nav.projects")}</Link>
+            <Link to="/#habilidades" className="navbar__link">{t("nav.skills")}</Link>
+            <Link to="/#contato" className="navbar__link">{t("nav.contact")}</Link>
           </nav>
 
           <div className="navbar__actions">

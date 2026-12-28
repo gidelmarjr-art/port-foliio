@@ -1,42 +1,53 @@
-import conecta from "../assets/img/conecta.png";
-import codeplac from "../assets/img/codeplac.jpeg";
-import portifolio from "../assets/img/portifolio.png";
-import polypla from "../assets/img/polypla.png";
-import financeday from "../assets/img/financeday.png";
-import nutricionista from "../assets/img/nutricionista.png";
-import docurasdahavs from "../assets/img/docurasdahavs.png";
-import draraquel from "../assets/img/draraquel.png";
-import gbrazcontabilidade from "../assets/img/gbrazcontabilidade.png";
-import yummy from "../assets/img/yummy.png";
-import minhasFinancias from "../assets/img/minhas-financias.png";
-import docurasdahavsfinancias from "../assets/img/docurasdahavsfinancias.png";
-import aurenirpsicologa from "../assets/img/aurenirpsicologa.png";
-import coffeebook from "../assets/img/CoffeBook.png";
-import rodofisc from "../assets/img/rodofisc.png";
-import infotech from "../assets/img/infotech.png";
-import floopstore from "../assets/img/floopstore.png";
-import andersonfotografo from "../assets/img/andersonfotografo.png";
-import leituracrist from "../assets/img/leituracrist.png";
-import threadly from "../assets/img/threadly.png";
-import bravabotanic from "../assets/img/bravabotanic.png";
+import codeplac from "../assets/img/codeplac.webp";
+import portifolio from "../assets/img/portifolio.webp";
+import polypla from "../assets/img/polypla.webp";
+import nutricionista from "../assets/img/nutricionista.webp";
+import docurasdahavs from "../assets/img/docurasdahavs.webp";
+import draraquel from "../assets/img/draraquel.webp";
+import gbrazcontabilidade from "../assets/img/gbrazcontabilidade.webp";
+import yummy from "../assets/img/yummy.webp";
+import minhasFinancias from "../assets/img/minhas-financias.webp";
+import docurasdahavsfinancias from "../assets/img/docurasdahavsfinancias.webp";
+import aurenirpsicologa from "../assets/img/aurenirpsicologa.webp";
+import coffeebook from "../assets/img/CoffeBook.webp";
+import rodofisc from "../assets/img/rodofisc.webp";
+import infotech from "../assets/img/infotech.webp";
+import floopstore from "../assets/img/floopstore.webp";
+import andersonfotografo from "../assets/img/andersonfotografo.webp";
+import leituracrist from "../assets/img/leituracrist.webp";
+import threadly from "../assets/img/threadly.webp";
+import bravabotanic from "../assets/img/bravabotanic.webp";
+import cortecerto from "../assets/img/cortecerto.webp";
+import fireburguer from "../assets/img/fireburguer.webp";
+import forneria from "../assets/img/forneria.webp";
+import matta from "../assets/img/matta.webp";
+import pupra from "../assets/img/pupra.webp";
 
-// repo e site são opcionais: cada botão só aparece se o link existir.
+// Tipos usados no filtro da biblioteca.
+export const categories = ["sistema", "loja", "site", "aplicativo"];
+
+// Para incluir um projeto, basta uma entrada nesta lista. repo e site são opcionais:
+// cada botão só aparece se o link existir. O texto detalhado fica em projectDetails.js.
 export const projects = [
   {
     id: "portifolio",
     name: "Portfólio",
     image: portifolio,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/port-foliio",
     tags: ["React", "JavaScript", "CSS", "Vercel"],
     description: {
-      pt: "Este site: estrutura em React com componentes reutilizáveis, sistema de temas e i18n, e animações inspiradas em blueprints técnicos.",
-      en: "This very site: a React structure with reusable components, a theme + i18n system, and animations inspired by technical blueprints.",
+      pt: "Este site: um portfólio em React com biblioteca de projetos, temas claro e escuro e versão em inglês.",
+      en: "This very site: a React portfolio with a project library, light and dark themes and two languages.",
     },
   },
   {
     id: "RodoFisc",
     name: "RodoFisc",
     image: rodofisc,
+    category: "sistema",
+    year: 2026,
     site: "https://rodofisc.rodofisc.workers.dev/",
     repo: "https://github.com/gidelmarjr-art",
     tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
@@ -49,21 +60,25 @@ export const projects = [
     id: "FloopStore",
     name: "FloopStore",
     image: floopstore,
+    category: "loja",
+    year: 2026,
     site: "https://floop-store-gray.vercel.app/",
     repo: "https://github.com/gidelmarjr-art/FloopStore",
-    tags: ["React", "JavaScript", "CSS", "TypeScript", "Python", "PostgreSQL"],
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "GSAP", "Tailwind CSS"],
     description: {
-      pt: "Plataforma SaaS 100% Web de alta performance para emissão, validação, gestão e guarda de Conhecimentos de Transporte Eletrônicos e Manifestos Eletrônicos de Documentos Fiscais",
-      en: "High-performance 100% Web SaaS platform for issuing, validating, managing, and storing Electronic Transport Knowledge and Electronic Manifests of Fiscal Documents.",
+      pt: "Loja fictícia de tênis em que dá para ver cada par em 3D, de todos os lados, antes de comprar.",
+      en: "A fictional sneaker store where you can see every pair in 3D, from all sides, before buying.",
     },
   },
   {
     id: "InfoTech",
     name: "InfoTech",
     image: infotech,
+    category: "aplicativo",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/InfoTech",
     site: "https://infotech-omega-dusky.vercel.app",
-    tags: ["C#", "PowerShell"],
+    tags: ["C#", ".NET", "Windows Forms", "PowerShell"],
     description: {
       pt: "Widget flutuante para computadores que mostra uso e temperatura de CPU, GPU e RAM em tempo real, inspirado no widget Desempenho do Xbox Game Bar.",
       en: "Floating widget for computers that displays real-time CPU, GPU, and RAM usage and temperature, inspired by the Xbox Game Bar's Performance widget.",
@@ -73,33 +88,25 @@ export const projects = [
     id: "AndersonFotografo",
     name: "Anderson Fotografo",
     image: andersonfotografo,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/Anderson-Fotografia",
     site: "https://anderson-luciano.vercel.app/",
-    tags: ["C#", "PowerShell"],
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "WebGL"],
     description: {
       pt: "Landing page e portfólio do fotógrafo Anderson Luciano: casamentos, ensaios, eventos, 15 anos, infantil, corporativo e esportes.",
       en: "Landing page and portfolio of photographer Anderson Luciano: weddings, photo shoots, events, 15 years, children, corporate and sports.",
     },
   },
   {
-    id: "InfoTech",
-    name: "InfoTech",
-    image: infotech,
-    repo: "https://github.com/gidelmarjr-art/InfoTech",
-    site: "https://infotech-omega-dusky.vercel.app",
-    tags: ["C#", "PowerShell"],
-    description: {
-      pt: "Widget flutuante para computadores que mostra uso e temperatura de CPU, GPU e RAM em tempo real, inspirado no widget Desempenho do Xbox Game Bar.",
-      en: "Floating widget for computers that displays real-time CPU, GPU, and RAM usage and temperature, inspired by the Xbox Game Bar's Performance widget.",
-    },
-  },
-  {
     id: "BravaBotanic",
     name: "Brava Botanic",
     image: bravabotanic,
+    category: "loja",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/BravaBotanica",
     site: "https://brava-botanica.vercel.app/",
-    tags: ["TypeScript", "JavaScript", "CSS", "HTML5"],
+    tags: ["React", "TypeScript", "Three.js", "Vite", "CSS"],
     description: {
       pt: "Site e loja de um refrigerante botânico artesanal, com uma lata em 3D que acompanha a rolagem da página.",
       en: "Website and store for an artisanal botanical soda, featuring a 3D can that follows the page scroll.",
@@ -109,9 +116,11 @@ export const projects = [
     id: "LeituraCrist",
     name: "Leitura em Cristo",
     image: leituracrist,
+    category: "aplicativo",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/LeituraCrist-",
     site: "https://leitura-crist.vercel.app/landing",
-    tags: ["JavaScript", "PLpgSQL", "CSS", "HTML", "Supabase"],
+    tags: ["React", "Vite", "JavaScript", "CSS", "Supabase", "PostgreSQL"],
     description: {
       pt: "Uma biblioteca de livros cristãos feita de indicações. Que a leitura de uma pessoa vire o começo de outra.",
       en: "A library of Christian books made of recommendations. That one person's reading becomes the beginning of another's.",
@@ -121,12 +130,84 @@ export const projects = [
     id: "Threadly",
     name: "Threadly",
     image: threadly,
+    category: "loja",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/Threadly",
     site: "https://threadly-kappa.vercel.app/",
-    tags: ["TypeScript", "JavaScript", "CSS", "Python"],
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "CSS"],
     description: {
-      pt: "Uma biblioteca de livros cristãos feita de indicações. Que a leitura de uma pessoa vire o começo de outra.",
-      en: "A library of Christian books made of recommendations. That one person's reading becomes the beginning of another's.",
+      pt: "Loja virtual de streetwear em que dá para girar cada roupa em 3D antes de escolher o tamanho.",
+      en: "A streetwear online store where you can spin each piece in 3D before picking a size.",
+    },
+  },
+  {
+    id: "CorteCerto",
+    name: "CorteCerto",
+    image: cortecerto,
+    category: "sistema",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/CorteCerto",
+    site: "https://corte-certo-sand.vercel.app/",
+    tags: ["Next.js", "React", "TypeScript", "Node.js", "Fastify", "PostgreSQL"],
+    description: {
+      pt: "Site de barbearia com agenda aberta: o cliente reserva a cadeira em menos de um minuto, e a casa cuida de tudo em um painel próprio.",
+      en: "A barbershop website with an open schedule: customers book a chair in under a minute, and the shop runs everything from its own dashboard.",
+    },
+  },
+  {
+    id: "FireBurguer",
+    name: "FireBurguer",
+    image: fireburguer,
+    category: "site",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/FireBurguer",
+    site: "https://fire-burguer-lime.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "Canvas"],
+    description: {
+      pt: "Site de hamburgueria em que o visitante monta o próprio burger, camada por camada, e pede pelo WhatsApp.",
+      en: "A burger restaurant website where visitors build their own burger, layer by layer, and order on WhatsApp.",
+    },
+  },
+  {
+    id: "Forneria",
+    name: "Forneria",
+    image: forneria,
+    category: "site",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/Forneria",
+    site: "https://forneria-gilt.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "Tailwind CSS", "Motion"],
+    description: {
+      pt: "Site de pizzaria de forno a lenha, com cardápio, montador de pizza meio a meio e pedido pelo WhatsApp.",
+      en: "A wood-fired pizzeria website, with a menu, a half-and-half pizza builder and ordering on WhatsApp.",
+    },
+  },
+  {
+    id: "Matta",
+    name: "Matta",
+    image: matta,
+    category: "loja",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/Matta",
+    site: "https://matta-pi.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "CSS 3D"],
+    description: {
+      pt: "Site e loja de produtos naturais, com uma estante em 3D que gira na abertura e o pedido enviado pelo WhatsApp.",
+      en: "A website and store for natural products, with a 3D shelf that spins in the opening and orders sent on WhatsApp.",
+    },
+  },
+  {
+    id: "Pupra",
+    name: "Pupra Açaí",
+    image: pupra,
+    category: "site",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/Pupra",
+    site: "https://pupra.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion"],
+    description: {
+      pt: "Landing page de uma açaiteria, em que a pessoa monta o copo camada por camada e pede pelo WhatsApp.",
+      en: "A landing page for an açaí shop, where people build their cup layer by layer and order on WhatsApp.",
     },
   },
 
@@ -134,9 +215,11 @@ export const projects = [
     id: "yummy",
     name: "Yummy - Restaurante",
     image: yummy,
+    category: "sistema",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/yummy",
     site: "https://yummy-one-phi.vercel.app",
-    tags: ["React", "Python", "CSS", "JavaScript", "Vercel", "MySQL", "Render"],
+    tags: ["React", "Python", "FastAPI", "PostgreSQL", "WebSocket"],
     description: {
       pt: "Aplicação web para restaurante, com landing page profissional e serviços como pedidos online.",
       en: "Web application for restaurants, with a professional landing page and services such as online ordering.",
@@ -146,12 +229,14 @@ export const projects = [
     id: "polypla",
     name: "Polypla",
     image: polypla,
+    category: "aplicativo",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/polyypla-as",
     site: "https://polypla.vercel.app",
-    tags: ["React", "JavaScript", "CSS", "Vercel"],
+    tags: ["React", "Vite", "Zustand", "JavaScript", "CSS"],
     description: {
-      pt: "Aplicação web de gerenciamento de tarefas e projetos com suporte a quadros interativos, organização de fluxo de trabalho e controle de status em tempo real.",
-      en: "Task and project management web app with interactive boards, workflow organization and real-time status tracking.",
+      pt: "Site para comparar traduções da Bíblia lado a lado, em até seis colunas que rolam juntas.",
+      en: "A site to compare Bible translations side by side, in up to six columns that scroll together.",
     },
   },
 
@@ -159,6 +244,8 @@ export const projects = [
     id: "minhas-financias",
     name: "Minhas Finanças",
     image: minhasFinancias,
+    category: "sistema",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/minhas-financias",
     site: "https://minhas-financias-navy.vercel.app",
     tags: [
@@ -179,8 +266,10 @@ export const projects = [
     id: "codeplac",
     name: "Codeplac",
     image: codeplac,
+    category: "sistema",
+    year: 2025,
     repo: "https://github.com/gidelmarjr-art/Codeplac",
-    tags: ["React", "CSS", "Java", "MySQL"],
+    tags: ["Java", "Spring Boot", "MySQL", "HTML", "CSS", "JavaScript"],
     description: {
       pt: "Plataforma online desenvolvida para facilitar a inscrição e gestão de competições de programação para estudantes de TI.",
       en: "Online platform built to streamline registration and management of programming competitions for IT students.",
@@ -190,9 +279,11 @@ export const projects = [
     id: "docuras-da-havs",
     name: "Doçuras da Hav's",
     image: docurasdahavs,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/docuras-da-havs",
     site: "https://docuras-da-havs.vercel.app",
-    tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
+    tags: ["React", "Vite", "GSAP", "Canvas", "CSS"],
     description: {
       pt: "Ateliê artesanal de bolos e doces personalizados, onde cada encomenda é desenhada, esculpida e decorada à mão para transformar datas especiais em memórias afetivas.",
       en: "Handcrafted cake and cookie boutique, where each order is designed, sculpted and decorated by hand to turn special dates into affectionate memories.",
@@ -203,9 +294,11 @@ export const projects = [
     id: "nutricionista",
     name: "Ana Giedry - Nutricionista",
     image: nutricionista,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/anagiedry-port",
     site: "https://anagiedry-port.vercel.app",
-    tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
+    tags: ["React", "Vite", "D3", "CSS"],
     description: {
       pt: "Página web para atendimento nutricional individualizado, guiado por ciência e pela sua rotina real através de uma nutricionista formada em ensino superior.",
       en: "Website for individualized nutritional care, guided by science and your real routine through a nutritionist graduated in higher education.",
@@ -216,6 +309,8 @@ export const projects = [
     id: "draraquel",
     name: "Dra. Raquel - Médica da Família e Paliativista",
     image: draraquel,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/draraquel",
     site: "https://draraquel-three.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
@@ -228,12 +323,14 @@ export const projects = [
     id: "gbrazcontabilidade",
     name: "GBraz Contabilidade - Escritório Contábil",
     image: gbrazcontabilidade,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/gbraz-contabilidade",
     site: "https://gbraz-contabilidade-sigma.vercel.app",
-    tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
+    tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Framer Motion"],
     description: {
-      pt: "Landing page profissional desenvolvida para serviços contábeis para diversas áreas, unindo competência técnica e escuta humana.",
-      en: "Professional landing page developed for various accounting services, combining technical competence and human listening.",
+      pt: "Landing page profissional desenvolvida para um escritório de contabilidade, com serviços para empresas de diversas áreas.",
+      en: "Professional landing page developed for an accounting firm, with services for companies in various fields.",
     },
   },
 
@@ -241,6 +338,8 @@ export const projects = [
     id: "docurasdahavs-financias",
     name: "Doçuras da Hav's - Finanças",
     image: docurasdahavsfinancias,
+    category: "sistema",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/docuras-da-havs-financias",
     site: "https://docuras-da-havs-financias.vercel.app",
     tags: ["React", "Vite", "CSS", "JavaScript", "Vercel"],
@@ -253,6 +352,8 @@ export const projects = [
     id: "aurenir-psicologa",
     name: "Aurenir Terto - Psicóloga",
     image: aurenirpsicologa,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/aurenir-psicologa",
     site: "https://aurenir-psicologa.vercel.app",
     tags: [
@@ -273,12 +374,18 @@ export const projects = [
     id: "coffeebook",
     name: "CoffeeBook",
     image: coffeebook,
+    category: "site",
+    year: 2026,
     repo: "https://github.com/gidelmarjr-art/CoffeBook",
     site: "https://coffebook.vercel.app",
-    tags: ["React", "JavaScript", "CSS", "Vercel"],
+    tags: ["React", "React Router", "Three.js", "Vite", "CSS"],
     description: {
       pt: "Uma aplicação web moderna desenvolvida para amantes de café e leitura, permitindo explorar harmonizações entre cafés especiais e livros.",
       en: "A modern web application developed for coffee and reading enthusiasts, allowing them to explore harmonies between speciality coffees and books.",
     },
   },
 ];
+
+export const projectSlug = (project) => project.id.toLowerCase();
+export const projectPath = (project) => `/projetos/${projectSlug(project)}`;
+export const findProject = (slug) => projects.find((project) => projectSlug(project) === slug.toLowerCase());

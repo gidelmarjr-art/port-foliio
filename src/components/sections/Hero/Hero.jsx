@@ -1,4 +1,5 @@
 import { ArrowUpRight, ArrowDown } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import Marquee from "../../ui/Marquee";
 import AnimatedBackdrop from "../AnimatedBackdrop/AnimatedBackdrop";
@@ -33,21 +34,21 @@ export default function Hero() {
           <p className="hero__bio">{t("hero.bio")}</p>
 
           <div className="hero__cta">
-            <a href="#contato" className="btn btn-primary" data-cursor-label="Ir">
+            <Link to="/#contato" className="btn btn-primary" data-cursor-label="Ir">
               {t("hero.ctaPrimary")}
               <ArrowUpRight size={16} />
-            </a>
-            <a href="#projetos" className="btn btn-secondary" data-cursor-label="Ver">
+            </Link>
+            <Link to="/#projetos" className="btn btn-secondary" data-cursor-label="Ver">
               {t("hero.ctaSecondary")}
-            </a>
+            </Link>
           </div>
         </div>
       </div>
 
-      <a href="#sobre" className="hero__scroll cursor-hover" data-cursor-label="↓">
+      <Link to="/#sobre" className="hero__scroll cursor-hover" data-cursor-label="↓">
         <span>{t("hero.scrollHint")}</span>
         <ArrowDown size={14} />
-      </a>
+      </Link>
 
       <div className="hero__marquee">
         <Marquee text={t("marquee.skills")} />

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { social } from "../../../data/site";
 import "./Footer.css";
@@ -9,9 +10,9 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer__inner">
-        <a href="#inicio" className="footer__back">
+        <Link to="/#inicio" className="footer__back">
           ↑ {t("footer.top")}
-        </a>
+        </Link>
 
         <span className="footer__copy">
           ©{year}. Gidelmar Júnior.

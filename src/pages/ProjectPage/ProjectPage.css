@@ -1,0 +1,236 @@
+.project {
+  padding-top: 140px;
+}
+
+.project__head {
+  margin-block: 44px 48px;
+}
+
+.project__head h1 {
+  max-width: 16ch;
+  font-size: clamp(38px, 7vw, 96px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.project__lead {
+  max-width: 62ch;
+  margin-top: 26px;
+  font-size: clamp(17px, 1.5vw, 20px);
+  color: var(--paper-dim);
+}
+
+.project__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* Fotos */
+.project__photo {
+  margin: 0;
+}
+
+.project__photo img,
+.project__cover {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background-color: var(--ink-2);
+}
+
+.project__photo figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.project__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 28px;
+  padding-block: 24px 72px;
+}
+
+/* Com número ímpar de fotos, a primeira ocupa a linha inteira. */
+.project__gallery.has-wide > :first-child {
+  grid-column: 1 / -1;
+}
+
+/* Ficha */
+.project__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 72px;
+  margin: 40px 0 0;
+}
+
+.project__facts dt {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.project__facts dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.project__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Texto */
+.project__section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 24px 56px;
+  margin-top: 72px;
+  padding-block: 40px 72px;
+  border-top: 1px solid var(--line);
+}
+
+.project__section + .project__section {
+  margin-top: 0;
+}
+
+.project__gallery + .project__section {
+  margin-top: 0;
+}
+
+.project__section h2 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.project__section p {
+  max-width: 64ch;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--paper-dim);
+}
+
+.project__section .project__purpose {
+  font-size: clamp(19px, 1.8vw, 24px);
+  line-height: 1.5;
+  color: var(--paper);
+}
+
+.project__how li {
+  max-width: 64ch;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 17px;
+  color: var(--paper-dim);
+}
+
+.project__how li:first-child {
+  padding-top: 0;
+}
+
+.project__how li:last-child {
+  border-bottom: 0;
+}
+
+.project__decisions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 40px;
+  margin: 44px 0 0;
+}
+
+.project__decisions dt {
+  font-weight: 600;
+  color: var(--paper);
+}
+
+.project__decisions dd {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* Próximo projeto */
+.project__next {
+  display: block;
+  padding-block: clamp(48px, 7vw, 88px);
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.project__next > .container {
+  display: block;
+}
+
+.project__next-label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.project__next-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.project__next-name svg {
+  flex-shrink: 0;
+  width: 0.8em;
+  height: 0.8em;
+  color: var(--flare);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.project__next:hover {
+  background-color: var(--ink-2);
+}
+
+.project__next:hover svg {
+  transform: translateX(8px);
+}
+
+@media (max-width: 860px) {
+  .project__section {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 48px;
+    padding-block: 32px 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .project {
+    padding-top: 112px;
+  }
+
+  .project__head {
+    margin-block: 32px;
+  }
+
+  .project__gallery,
+  .project__decisions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project__facts {
+    gap: 24px 48px;
+  }
+}

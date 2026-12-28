@@ -1,14 +1,11 @@
-.sheet.projects {
-  position: relative;
-  width: 100%;
+.projects__all {
+  display: flex;
+  justify-content: center;
+  margin-top: 72px;
 }
 
-.projects__title {
-  margin-bottom: 20px;
-}
-
-.projects__carousel {
-  width: calc(100vw - 48px);
-  margin-left: 50%;
-  transform: translateX(-50%);
+@media (max-width: 720px) {
+  .projects__all {
+    margin-top: 48px;
+  }
 }
