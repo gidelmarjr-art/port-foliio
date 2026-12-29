@@ -3,11 +3,11 @@ import { Link } from "react-router-dom";
 import { useLang } from "../../../context/LangContext";
 import { useScrollReveal } from "../../../hooks/useScrollReveal";
 import ProjectCard from "../../ui/ProjectCard/ProjectCard";
-import { projects } from "../../../data/projects";
+import { findProject, projects } from "../../../data/projects";
 import "./Projects.css";
 
-// A prévia segue a ordem de projects.js, sem o próprio portfólio.
-const preview = projects.filter((project) => project.id !== "portifolio").slice(0, 6);
+// Os dois projetos em destaque na home. Para trocar, basta mudar os ids.
+const featured = ["RodoFisc", "FloopStore"].map(findProject);
 
 function PreviewItem({ project }) {
   const ref = useScrollReveal();
@@ -20,6 +20,7 @@ function PreviewItem({ project }) {
 
 export default function Projects() {
   const { t } = useLang();
+  const allRef = useScrollReveal();
 
   return (
     <section className="sheet projects" id="projetos">
@@ -30,15 +31,18 @@ export default function Projects() {
         </h2>
 
         <ul className="project-grid">
-          {preview.map((project) => (
+          {featured.map((project) => (
             <PreviewItem key={project.id} project={project} />
           ))}
         </ul>
 
-        <div className="projects__all">
-          <Link to="/projetos" className="btn btn-primary">
-            {t("projects.seeAll")} ({projects.length})
-            <ArrowRight size={16} />
+        <div ref={allRef} className="projects__all reveal">
+          <Link to="/projetos">
+            <span className="projects__all-label">{t("projects.seeAll")}</span>
+            <span className="projects__all-count">{projects.length}</span>
+            <span className="projects__all-go" aria-hidden="true">
+              <ArrowRight size={26} />
+            </span>
           </Link>
         </div>
       </div>
