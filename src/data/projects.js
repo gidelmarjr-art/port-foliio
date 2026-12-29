@@ -20,6 +20,7 @@ import bravabotanic from "../assets/img/bravabotanic.webp";
 import conecta from "../assets/img/conecta.webp";
 import financeday from "../assets/img/financeday.webp";
 import cortecerto from "../assets/img/cortecerto.webp";
+import cozypet from "../assets/img/cozypet.webp";
 import fireburguer from "../assets/img/fireburguer.webp";
 import forneria from "../assets/img/forneria.webp";
 import matta from "../assets/img/matta.webp";
@@ -157,6 +158,20 @@ export const projects = [
     },
   },
   {
+    id: "CozyPet",
+    name: "CozyPet",
+    image: cozypet,
+    category: "loja",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/CozyPet",
+    site: "https://cozy-pet-jade.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Celery"],
+    description: {
+      pt: "Petshop com pedido online e rastreio ao vivo: o Caramelo leva a caixa, e o cliente acompanha cada etapa sem criar conta.",
+      en: "A pet shop with online orders and live tracking: Caramelo carries the box, and customers follow each stage without an account.",
+    },
+  },
+  {
     id: "FireBurguer",
     name: "FireBurguer",
     image: fireburguer,
@@ -180,8 +195,8 @@ export const projects = [
     site: "https://coffebook.vercel.app",
     tags: ["React", "React Router", "Three.js", "Vite", "CSS"],
     description: {
-      pt: "Uma aplicação web moderna desenvolvida para amantes de café e leitura, permitindo explorar harmonizações entre cafés especiais e livros.",
-      en: "A modern web application developed for coffee and reading enthusiasts, allowing them to explore harmonies between speciality coffees and books.",
+      pt: "Site e cardápio digital de uma cafeteria com livraria, com uma entrada em 3D em que o café cai na xícara conforme a rolagem.",
+      en: "Website and digital menu for a coffee shop with a bookstore, with a 3D opening where coffee falls into the cup as you scroll.",
     },
   },
   {

@@ -417,6 +417,56 @@ export const projectDetails = {
     ],
   },
 
+  cozypet: {
+    pt: {
+      purpose:
+        "Depois de comprar pela internet, a dúvida é sempre a mesma: onde está o meu pedido? O CozyPet é um petshop que responde a isso na tela. O cliente compra sem criar conta, recebe um código e vê o Caramelo, o cachorro da marca, levar a caixa até a porta. O conteúdo atual é de amostra.",
+      how: [
+        "O cliente escolhe entre 26 produtos, com filtro para cachorro, gato e passarinho.",
+        "Uma calculadora estima quanto o pet come por dia e quanto tempo o saco de ração dura.",
+        "A compra pede só nome, WhatsApp e endereço, e o pagamento é feito na entrega.",
+        "A página do pedido se atualiza sozinha, e a cor, o texto e a cena mudam a cada etapa.",
+        "No painel, a loja passa cada pedido para a próxima etapa e cuida de produtos, preços e estoque.",
+        "Cada mudança gera um aviso ao cliente. Por enquanto, o envio é simulado.",
+      ],
+      built:
+        "O projeto tem duas partes. O site e o painel usam Next.js 16, React 19, TypeScript e Tailwind CSS, com animações em Motion. O servidor é feito em Python com FastAPI, guarda tudo em PostgreSQL e usa Celery para a fila de avisos.",
+      decisions: [
+        ["Última unidade protegida", "O servidor trava o produto enquanto confere e baixa o estoque, então dois clientes nunca levam o mesmo item."],
+        ["Aviso sem espera", "O aviso é gravado junto com a mudança de status e enviado depois. Se a fila cair, ele não se perde."],
+        ["Rastreio com privacidade", "Quem tem o código vê só o primeiro nome e o nome do pet. Telefone, e-mail e endereço nunca aparecem."],
+        ["Um passo por vez", "O servidor recusa pular etapas, e só dá para cancelar antes de a caixa sair da loja."],
+      ],
+    },
+    en: {
+      purpose:
+        "After buying online, the question is always the same: where is my order? CozyPet is a pet shop that answers it on screen. Customers buy without an account, get a code and watch Caramelo, the brand's dog, carry the box to their door. The current content is sample data.",
+      how: [
+        "Customers choose from 26 products, with a filter for dogs, cats and birds.",
+        "A calculator estimates how much the pet eats per day and how long the food bag lasts.",
+        "Checkout asks only for name, WhatsApp and address, and payment is made on delivery.",
+        "The order page updates by itself, and the color, text and scene change at each stage.",
+        "On the dashboard, the shop moves each order to the next stage and manages products, prices and stock.",
+        "Each change creates a notice for the customer. For now, sending is simulated.",
+      ],
+      built:
+        "The project has two parts. The site and dashboard use Next.js 16, React 19, TypeScript and Tailwind CSS, with animations in Motion. The server is built in Python with FastAPI, stores everything in PostgreSQL and uses Celery for the notice queue.",
+      decisions: [
+        ["The last unit is protected", "The server locks the product while checking and updating the stock, so two customers never get the same item."],
+        ["Notices without waiting", "The notice is saved along with the status change and sent later. If the queue goes down, it is not lost."],
+        ["Tracking with privacy", "Whoever has the code sees only the first name and the pet's name. Phone, e-mail and address never appear."],
+        ["One step at a time", "The server refuses to skip stages, and an order can only be canceled before the box leaves the shop."],
+      ],
+    },
+    captions: [
+      ["Abertura, com o Caramelo", "Opening, with Caramelo"],
+      ["Catálogo de produtos", "Product catalog"],
+      ["O caminho do pedido, que anda com a rolagem", "The order's path, which moves as you scroll"],
+      ["Rastreio do pedido", "Order tracking"],
+      ["Painel da loja, com clientes inventados", "Shop dashboard, with made-up customers"],
+    ],
+  },
+
   fireburguer: {
     pt: {
       purpose:
