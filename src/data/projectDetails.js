@@ -367,6 +367,156 @@ export const projectDetails = {
     ],
   },
 
+  kronopro: {
+    pt: {
+      purpose:
+        "Um relógio inteligente costuma ser vendido por uma lista de números. O KronoPro mostra o que há embaixo do vidro: o relógio se desmonta em 3D conforme a página desce, e cada peça explica para que serve. Depois, a loja leva a pessoa até o fim da compra. É um projeto de portfólio, com preços de amostra e pagamento de demonstração.",
+      how: [
+        "A rolagem abre o relógio em quinze peças, e dá para girar o conjunto e ver cada uma de perto.",
+        "No configurador, a pessoa troca caixa, cor, pulseira e mostrador, e o preço acompanha.",
+        "Com a medida do pulso, o site mostra quais dos dez modelos servem.",
+        "A compra tem três passos, sem cadastro: carrinho, entrega pelo CEP e pagamento por Pix, cartão ou na porta.",
+        "Também dá para marcar uma prova na loja, com serviço, especialista e horário livre.",
+        "Um código mostra o andamento, e a equipe avança cada pedido em um painel próprio.",
+      ],
+      built:
+        "Feito com Next.js 16, React 19 e TypeScript, com CSS próprio. O 3D usa Three.js, e a rolagem é animada com GSAP e Lenis. A API guarda preços, pedidos e agenda em PostgreSQL, e o Zod confere tudo o que chega.",
+      decisions: [
+        ["O relógio é código", "Forma, placa e bateria são descritas em Python, no Blender. As fotos e o 3D saem da mesma origem, por isso combinam."],
+        ["3D que não trava a página", "O configurador desenha fora da linha principal do navegador, então a rolagem e os cliques continuam soltos."],
+        ["Preço só do servidor", "O navegador manda apenas as escolhas. O servidor refaz a conta e avisa se o total mudou."],
+        ["Cartão fora do servidor", "O número fica na tela de quem compra. O servidor recebe só um código, a bandeira e o final."],
+      ],
+    },
+    en: {
+      purpose:
+        "Smartwatches are usually sold through a list of numbers. KronoPro shows what is under the glass: the watch comes apart in 3D as the page scrolls, and each part explains what it is for. Then the store takes people through the whole purchase. It is a portfolio project, with sample prices and demo payments.",
+      how: [
+        "Scrolling opens the watch into fifteen parts, and you can spin the set and see each one up close.",
+        "In the configurator, people change the case, color, strap and watch face, and the price follows.",
+        "With the wrist measurement, the site shows which of the ten models fit.",
+        "Checkout has three steps and no sign-up: cart, delivery by postal code and payment by Pix, card or at the door.",
+        "You can also book a fitting at the store, choosing the service, the specialist and a free time.",
+        "A code shows the progress, and the team moves each order forward on its own dashboard.",
+      ],
+      built:
+        "Built with Next.js 16, React 19 and TypeScript, with custom CSS. The 3D uses Three.js, and scrolling is animated with GSAP and Lenis. The API stores prices, orders and bookings in PostgreSQL, and Zod checks everything that comes in.",
+      decisions: [
+        ["The watch is code", "Shape, board and battery are described in Python, in Blender. Photos and 3D come from the same source, so they match."],
+        ["3D that does not block the page", "The configurator draws outside the browser's main thread, so scrolling and clicks stay smooth."],
+        ["Prices only from the server", "The browser sends just the choices. The server redoes the math and says so if the total changed."],
+        ["Cards stay off the server", "The number stays on the buyer's screen. The server gets only a code, the brand and the last digits."],
+      ],
+    },
+    captions: [
+      ["Abertura", "Opening"],
+      ["O relógio desmontado em 3D", "The watch taken apart in 3D"],
+      ["Configurador", "Configurator"],
+      ["Pagamento de demonstração", "Demo payment"],
+      ["Painel da equipe, com clientes inventados", "Team dashboard, with made-up customers"],
+    ],
+  },
+
+  vektorlens: {
+    pt: {
+      purpose:
+        "Comprar óculos pela internet é difícil porque a pessoa não consegue ver a armação de todos os lados. Na VektorLens, loja de óculos inteligentes, ela gira o modelo em 3D, testa cores e lentes e, se quiser, marca uma prova. É um projeto de portfólio, e nenhum pagamento é cobrado.",
+      how: [
+        "Na abertura, os óculos se montam peça por peça, com placa, bateria e parafusos.",
+        "São quinze armações, com três cores cada e cinco tipos de lente.",
+        "O modelo gira com o mouse ou com o dedo, e o preço muda na hora.",
+        "Cada armação tem página própria, com desenho técnico e medidas em escala.",
+        "O pedido aceita óculos com ou sem grau, e a prova só mostra horários livres.",
+        "Com um código, o cliente acompanha tudo sem senha. A equipe cuida da agenda e dos pedidos em um painel.",
+      ],
+      built:
+        "Feito com Next.js 16, React 19 e TypeScript, com Three.js no configurador e GSAP e Lenis nas animações. A API usa PostgreSQL para catálogo, pedidos e agenda, e o Zod para conferir cada dado recebido.",
+      decisions: [
+        ["Óculos feitos em código", "As armações, as fotos e o filme da abertura são gerados em Python, no Blender, sem foto de banco de imagens."],
+        ["Um horário, uma pessoa", "A API atende uma reserva por vez para cada especialista, e o próprio banco recusa horários que se cruzam."],
+        ["Pedido que não duplica", "Cada envio leva uma chave única. Clicar duas vezes devolve o pedido que já existe."],
+        ["Plano B para o 3D", "Sem suporte a 3D, entra a foto. Se o filme da abertura demorar, uma versão curta toma o lugar."],
+      ],
+    },
+    en: {
+      purpose:
+        "Buying glasses online is hard because you cannot see the frame from every side. At VektorLens, a smart glasses store, people spin the model in 3D, try colors and lenses and, if they want, book a fitting. It is a portfolio project, and no payment is charged.",
+      how: [
+        "In the opening, the glasses are put together piece by piece, with board, battery and screws.",
+        "There are fifteen frames, with three colors each and five types of lens.",
+        "The model spins with the mouse or a finger, and the price changes right away.",
+        "Each frame has its own page, with a technical drawing and measurements to scale.",
+        "Orders accept glasses with or without prescription, and fittings only show free times.",
+        "With a code, customers follow everything without a password. The team handles bookings and orders on a dashboard.",
+      ],
+      built:
+        "Built with Next.js 16, React 19 and TypeScript, with Three.js in the configurator and GSAP and Lenis for animations. The API uses PostgreSQL for the catalog, orders and bookings, and Zod to check every piece of data received.",
+      decisions: [
+        ["Glasses made in code", "The frames, the photos and the opening film are generated in Python, in Blender, with no stock photos."],
+        ["One time, one person", "The API handles one booking at a time for each specialist, and the database itself refuses overlapping times."],
+        ["Orders that do not duplicate", "Each submission carries a unique key. Clicking twice returns the order that already exists."],
+        ["A fallback for the 3D", "Without 3D support, a photo takes its place. If the opening film is slow, a short version steps in."],
+      ],
+    },
+    captions: [
+      ["Abertura", "Opening"],
+      ["Os óculos se montando na entrada", "The glasses coming together in the intro"],
+      ["Configurador", "Configurator"],
+      ["Coleção com quinze armações", "Collection with fifteen frames"],
+      ["Painel da equipe, com clientes inventados", "Team dashboard, with made-up customers"],
+    ],
+  },
+
+  jibbo: {
+    pt: {
+      purpose:
+        "A Jibbo é uma loja de barras de proteína em que a graça está em misturar. O cliente monta a própria caixa entre dezesseis sabores, compra sem criar conta e vê o pedido andar na tela. É um projeto de portfólio: a loja funciona inteira, mas o pagamento é simulado e nada é enviado.",
+      how: [
+        "Na abertura, a barra enverga e parte ao meio, e as metades viram a letra I da marca.",
+        "A caixa leva de 4 a 16 barras, escolhidas uma a uma, de um sabor só ou em um mix sorteado.",
+        "Cada sabor tem rótulo completo, com ingredientes, alérgenos e tabela nutricional.",
+        "O CEP preenche a rua e mostra o dia e o preço da entrega, e dá para pagar com Pix, cartão ou na porta.",
+        "A página do pedido se atualiza sozinha, e a cor e o texto mudam a cada etapa.",
+        "No painel, a loja cuida de pedidos, estoque, preços e cupons.",
+      ],
+      built:
+        "O site e o painel usam React 19, Vite, TypeScript e Tailwind CSS, com Motion nas animações e Zustand para guardar a caixa e o carrinho. O servidor é feito em Python com FastAPI e PostgreSQL.",
+      decisions: [
+        ["O servidor refaz a conta", "Preço, estoque, cupom e frete são conferidos de novo. Se o total não bate com o que a pessoa viu, o pedido não entra."],
+        ["Última barra protegida", "Os sabores ficam travados enquanto o estoque é conferido, então dois clientes nunca levam a mesma barra."],
+        ["Pix com prazo", "As barras ficam separadas por tempo limitado. Se o pagamento não chega, elas voltam para a prateleira."],
+        ["Dado pessoal com validade", "Nome, contato e endereço são apagados depois de um prazo, e a venda continua nas contas."],
+      ],
+    },
+    en: {
+      purpose:
+        "Jibbo is a protein bar store where the fun is in mixing. Customers build their own box from sixteen flavors, buy without an account and watch the order move on screen. It is a portfolio project: the whole store works, but payment is simulated and nothing is shipped.",
+      how: [
+        "In the opening, the bar bends and snaps in half, and the halves become the letter I of the brand.",
+        "The box holds 4 to 16 bars, picked one by one, in a single flavor or in a random mix.",
+        "Each flavor has a full label, with ingredients, allergens and a nutrition table.",
+        "The postal code fills in the street and shows the delivery day and price, and you can pay by Pix, card or at the door.",
+        "The order page updates by itself, and the color and text change at each stage.",
+        "On the dashboard, the store manages orders, stock, prices and coupons.",
+      ],
+      built:
+        "The site and dashboard use React 19, Vite, TypeScript and Tailwind CSS, with Motion for animations and Zustand to keep the box and the cart. The server is built in Python with FastAPI and PostgreSQL.",
+      decisions: [
+        ["The server redoes the math", "Price, stock, coupon and shipping are checked again. If the total does not match what the person saw, the order is not accepted."],
+        ["The last bar is protected", "Flavors are locked while the stock is checked, so two customers never get the same bar."],
+        ["Pix with a deadline", "Bars are set aside for a limited time. If the payment does not arrive, they go back on the shelf."],
+        ["Personal data expires", "Name, contact and address are erased after a set period, and the sale stays in the accounts."],
+      ],
+    },
+    captions: [
+      ["Abertura", "Opening"],
+      ["Os dezesseis sabores", "The sixteen flavors"],
+      ["Montagem da caixa", "Building the box"],
+      ["Pedido a caminho", "Order on the way"],
+      ["Painel da loja, com clientes inventados", "Store dashboard, with made-up customers"],
+    ],
+  },
+
   cortecerto: {
     pt: {
       purpose:

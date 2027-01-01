@@ -19,6 +19,9 @@ import threadly from "../assets/img/threadly.webp";
 import bravabotanic from "../assets/img/bravabotanic.webp";
 import conecta from "../assets/img/conecta.webp";
 import financeday from "../assets/img/financeday.webp";
+import kronopro from "../assets/img/kronopro.webp";
+import vektorlens from "../assets/img/vektorlens.webp";
+import jibbo from "../assets/img/jibbo.webp";
 import cortecerto from "../assets/img/cortecerto.webp";
 import cozypet from "../assets/img/cozypet.webp";
 import fireburguer from "../assets/img/fireburguer.webp";
@@ -141,6 +144,48 @@ export const projects = [
     description: {
       pt: "Loja virtual de streetwear em que dá para girar cada roupa em 3D antes de escolher o tamanho.",
       en: "A streetwear online store where you can spin each piece in 3D before picking a size.",
+    },
+  },
+  {
+    id: "KronoPro",
+    name: "KronoPro",
+    image: kronopro,
+    category: "loja",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/KronoPro",
+    site: "https://krono-pro.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "GSAP", "PostgreSQL", "Blender"],
+    description: {
+      pt: "Loja de relógio inteligente em que o produto se desmonta em 3D conforme a página desce, com configurador e compra completa.",
+      en: "A smartwatch store where the product comes apart in 3D as the page scrolls, with a configurator and full checkout.",
+    },
+  },
+  {
+    id: "VektorLens",
+    name: "VektorLens",
+    image: vektorlens,
+    category: "loja",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/VektorLens",
+    site: "https://vektor-lens.vercel.app",
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "GSAP", "PostgreSQL", "Blender"],
+    description: {
+      pt: "Loja de óculos inteligentes em que a pessoa gira a armação em 3D, escolhe cor e lente e pode marcar uma prova.",
+      en: "A smart glasses store where people spin the frame in 3D, choose the color and lens and can book a fitting.",
+    },
+  },
+  {
+    id: "Jibbo",
+    name: "Jibbo",
+    image: jibbo,
+    category: "loja",
+    year: 2026,
+    repo: "https://github.com/gidelmarjr-art/Jibbo",
+    site: "https://jibbo.vercel.app",
+    tags: ["React", "Vite", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL"],
+    description: {
+      pt: "Loja de barras de proteína: o cliente monta a caixa entre dezesseis sabores e acompanha o pedido ao vivo.",
+      en: "A protein bar store: customers build their box from sixteen flavors and follow the order live.",
     },
   },
   {
